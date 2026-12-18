@@ -1,4 +1,18 @@
 import './App.css'
+import ProjectCard from './components/ProjectCard'
+
+const projects = [
+  {
+    title: 'Portfolio website',
+    description: 'A personal portfolio website built with React and Vite.',
+    href: 'https://github.com/RamaKrishna41/ramakrishna-portfolio',
+  },
+  {
+    title: 'Django Blog deployment',
+    description: 'Deployment setup for a Django blog application on AWS EC2.',
+    href: 'https://github.com/RamaKrishna41/cicd_django',
+  },
+]
 
 function ProjectCard({ title, description, href }) {
   return (
@@ -38,16 +52,14 @@ function App() {
         <section id="projects">
           <h2>Projects</h2>
           <div className="projects-grid">
-            <ProjectCard
-              title="Portfolio website"
-              description="A personal portfolio website built with React and Vite."
-              href="https://github.com/RamaKrishna41/ramakrishna-portfolio"
-            />
-            <ProjectCard
-              title="Django Blog deployment"
-              description="Deployment setup for a Django blog application on AWS EC2."
-              href="https://github.com/RamaKrishna41/cicd_django"
-            />
+            {projects.map((project) => (
+              <ProjectCard
+                key={project.title}
+                title={project.title}
+                description={project.description}
+                href={project.href}
+              />
+            ))}
           </div>
         </section>
 

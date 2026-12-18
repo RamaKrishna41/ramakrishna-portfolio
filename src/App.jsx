@@ -16,7 +16,9 @@ function App() {
   return (
     <>
       <header className="site-header">
-        <a className="site-name" href="#home">Rama Krishna Gonuguntla</a>
+        <a className="site-name" href="#home">
+          Rama Krishna Gonuguntla
+        </a>
 
         <nav aria-label="Main navigation">
           <a href="#projects">Projects</a>
@@ -40,6 +42,11 @@ function App() {
               title="Portfolio website"
               description="A personal portfolio website built with React and Vite."
               href="https://github.com/RamaKrishna41/ramakrishna-portfolio"
+            />
+            <ProjectCard
+              title="Django Blog deployment"
+              description="Deployment setup for a Django blog application on AWS EC2."
+              href="https://github.com/RamaKrishna41/cicd_django"
             />
           </div>
         </section>

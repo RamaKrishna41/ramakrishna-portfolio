@@ -1,5 +1,17 @@
 import './App.css'
 
+function ProjectCard({ title, description, href }) {
+  return (
+    <article className="project-card">
+      <h3>{title}</h3>
+      <p>{description}</p>
+      <a href={href} target="_blank" rel="noreferrer">
+        View source
+      </a>
+    </article>
+  )
+}
+
 function App() {
   return (
     <>
@@ -23,7 +35,13 @@ function App() {
 
         <section id="projects">
           <h2>Projects</h2>
-          <p>I’ll add projects here in a later step.</p>
+          <div className="projects-grid">
+            <ProjectCard
+              title="Portfolio website"
+              description="A personal portfolio website built with React and Vite."
+              href="https://github.com/RamaKrishna41/ramakrishna-portfolio"
+            />
+          </div>
         </section>
 
         <section id="resume">
